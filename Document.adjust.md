@@ -7,5 +7,5 @@ Applies an adjustment layer
 Name | Type | Description
 --- | --- | --- |
 [adjustment](https://github.com/Marcotrombino/Pandora2/wiki/Document.adjustments) | String | adjustment name 
-params | Array | adjustment parameters
+[params](https://github.com/Marcotrombino/Pandora2/wiki/Document.adjustments) | Array | adjustment parameters
 ***
