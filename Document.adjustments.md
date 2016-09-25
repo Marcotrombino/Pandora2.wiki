@@ -1,5 +1,5 @@
 ## `@property` Document.adjustments
-Applies an adjustment layer
+Adjustment methods
 #### `@global object` : Document
 #### `@properties` : `@methods`
 
@@ -7,7 +7,7 @@ Name | Type | Description
 --- | --- | ---
 data | Array | Canvas data before being processed |
 &#x1F534; params | Array | adjustment parameters
-**`@return`**: **{Array}** data : Canvas data after being processed |
+**`@return`**: **data** | **Array** | **Canvas data after being processed**
 
 ***
 #### `@properties`:
