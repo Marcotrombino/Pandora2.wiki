@@ -3,6 +3,25 @@ Contains utility methods
 #### `@namespace` : Pandora 
 #### `@properties` :
 
+* `@methods` : `gradients`<br>Return a gradient
+
+Name | Type | Value | Description
+--- | --- | --- | ---
+ctx | CanvasRenderingContext2D |  | Canvas context
+gradient | String | &#x1F537; gradient | Gradient name
+width | Number | | Gradient width
+height | Number | | Gradient height
+
+&#x1F537; gradient : 
+* `blackToWhite`
+* `whiteToBlack`
+* `pannacotta`
+* `light-brick`
+* `brick`
+* `sprite`
+
+***
+
 * `@methods` : `luminance`<br>Return CIE luminance from RGB
 
 Name | Type | Value | Description
