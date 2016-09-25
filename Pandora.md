@@ -14,3 +14,6 @@ list | Array | `urls` | Images url
 Name | Type | Value | Description
 --- | --- | --- | ---
 cached | Array | `<img>` | `<img>` tags
+
+###Init 
+[Document](https://github.com/Marcotrombino/Pandora2/wiki/Pandora.Document)
