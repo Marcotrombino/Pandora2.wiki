@@ -3,7 +3,7 @@ Navigate in the Wiki to find all Pandora's methods and configurations
 ***
 
 ##`@namespace` Pandora
-##Preload images
+###Preload images
 **`Pandora.load`** : Be sure to preload images before init your Documents
 
 * `@parameters` : 
